@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Interaktion-Varianten — Skizze 2026</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --cream: #F4EFE3;
@@ -30,7 +27,7 @@
   html, body {
     background: var(--cream);
     color: var(--ink);
-    font-family: 'IBM Plex Sans', sans-serif;
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
@@ -50,7 +47,7 @@
 
   .preamble {
     display: flex; align-items: center; gap: 14px;
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
     font-size: 11px; letter-spacing: 0.12em;
     text-transform: uppercase; color: var(--ink-mute);
     margin-bottom: 24px;
@@ -58,7 +55,7 @@
   .preamble::before { content:''; width:24px; height:1px; background:var(--ink-mute); }
 
   h1 {
-    font-family: 'Fraunces', serif;
+    font-family: 'Iowan Old Style', Georgia, serif;
     font-weight: 400; font-size: clamp(32px, 5vw, 44px);
     line-height: 1.05; letter-spacing: -0.02em;
     margin-bottom: 16px;
@@ -66,7 +63,7 @@
   h1 em { font-style: italic; font-weight: 300; color: var(--accent); }
 
   .lede {
-    font-family: 'Fraunces', serif; font-weight: 300;
+    font-family: 'Iowan Old Style', Georgia, serif; font-weight: 300;
     font-size: 17px; line-height: 1.55; color: var(--ink-soft);
     max-width: 580px; margin-bottom: 36px;
   }
@@ -83,14 +80,14 @@
   .variants button {
     appearance: none; background: none; border: none;
     cursor: pointer; padding: 12px 18px;
-    font-family: 'IBM Plex Sans', sans-serif;
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
     font-size: 14px; font-weight: 500;
     color: var(--ink-soft); border-radius: 6px;
     display: flex; align-items: center; gap: 8px;
     transition: all 0.25s ease;
   }
   .variants button .num {
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
     font-size: 11px; opacity: 0.6;
   }
   .variants button:hover { color: var(--ink); background: var(--rule-soft); }
@@ -100,7 +97,7 @@
   .variants button.active .num { opacity: 0.8; }
 
   .variant-desc {
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
     font-size: 11px; letter-spacing: 0.04em;
     color: var(--ink-mute); margin: 12px 0 32px;
     line-height: 1.5;
@@ -126,9 +123,9 @@
     display: flex; justify-content: space-between; align-items: baseline;
     gap: 16px; flex-wrap: wrap;
   }
-  .dash-title { font-family:'Fraunces',serif; font-size:20px; font-weight:500; }
+  .dash-title { font-family:'Iowan Old Style', Georgia, serif; font-size:20px; font-weight:500; }
   .dash-meta {
-    font-family:'IBM Plex Mono',monospace; font-size:11px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:11px;
     letter-spacing:0.08em; color:var(--ink-mute); text-transform:uppercase;
   }
 
@@ -139,11 +136,11 @@
     display: flex; align-items: center; gap: 14px;
   }
   .quarter-label {
-    font-family:'IBM Plex Mono',monospace; font-size:10px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:10px;
     letter-spacing:0.14em; text-transform:uppercase; color:var(--accent);
     font-weight:500; flex-shrink:0;
   }
-  .quarter-text { font-family:'Fraunces',serif; font-size:16px; font-weight:500; }
+  .quarter-text { font-family:'Iowan Old Style', Georgia, serif; font-size:16px; font-weight:500; }
 
   /* KPI GRID */
   .kpi-grid {
@@ -159,12 +156,12 @@
   }
   .kpi:hover { background: #fdfaf1; }
   .kpi-label {
-    font-family:'IBM Plex Mono',monospace; font-size:10px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:10px;
     letter-spacing:0.12em; text-transform:uppercase;
     color:var(--ink-mute); margin-bottom:8px;
   }
   .kpi-value {
-    font-family:'Fraunces',serif; font-size:26px; font-weight:500;
+    font-family:'Iowan Old Style', Georgia, serif; font-size:26px; font-weight:500;
     line-height:1; margin-bottom:6px;
   }
   .kpi-meta { font-size:12px; color:var(--ink-soft); }
@@ -175,7 +172,7 @@
   /* WEEK LIST */
   .week-list { padding: 24px 28px 28px; }
   .week-label {
-    font-family:'IBM Plex Mono',monospace; font-size:10px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:10px;
     letter-spacing:0.12em; text-transform:uppercase;
     color:var(--ink-mute); margin-bottom:12px;
   }
@@ -189,7 +186,7 @@
   .week-item:last-child { border-bottom: none; }
   .week-item:hover { color: var(--ink); }
   .week-item .marker {
-    font-family:'IBM Plex Mono',monospace; font-size:11px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:11px;
     color:var(--ink-mute); flex-shrink:0; padding-top:2px;
   }
 
@@ -213,7 +210,7 @@
     width: 100%; height: 36px; display: block;
   }
   body[data-pattern="sparkline"] .kpi-detail-hint {
-    font-family:'IBM Plex Mono',monospace; font-size:10px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:10px;
     color:var(--ink-mute); letter-spacing:0.04em; margin-top:6px;
   }
   body[data-pattern="sparkline"] .week-item-actions {
@@ -230,7 +227,7 @@
   body[data-pattern="sparkline"] .action-btn {
     appearance: none; background: var(--rule-soft); border: none;
     border-radius: 4px; padding: 6px 12px; cursor: pointer;
-    font-family:'IBM Plex Sans',sans-serif; font-size:12px;
+    font-family:system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:12px;
     color: var(--ink-soft); margin-right: 6px;
     transition: background 0.2s;
   }
@@ -241,7 +238,7 @@
     position: absolute;
     background: var(--postit);
     padding: 14px 16px; border-radius: 2px;
-    font-family: 'Caveat', cursive; font-size: 16px;
+    font-family: 'Bradley Hand', 'Segoe Print', cursive; font-size: 16px;
     color: #3a2e16; line-height: 1.3;
     box-shadow: 0 4px 12px -2px rgba(30,26,20,0.18), 0 1px 2px rgba(30,26,20,0.1);
     transform: rotate(-2deg) scale(0.9);
@@ -266,7 +263,7 @@
   }
   body[data-pattern="postit"] .postit-link {
     display: inline-block; margin-top: 6px;
-    font-family:'IBM Plex Mono',monospace; font-size:11px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:11px;
     color: var(--bakery); text-decoration: none;
   }
   body[data-pattern="postit"] .postit-link:hover { text-decoration: underline; }
@@ -334,7 +331,7 @@
     opacity: 0.7;
   }
   body[data-pattern="magicpen"] .magic-hint {
-    font-family:'IBM Plex Mono',monospace; font-size:10px;
+    font-family:ui-monospace, Menlo, Consolas, monospace; font-size:10px;
     letter-spacing:0.04em; opacity: 0.7;
     text-transform: uppercase; margin-top: 6px; display: block;
   }
@@ -360,7 +357,7 @@
   .signature {
     margin-top: 36px;
     text-align: center;
-    font-family:'Fraunces',serif; font-style:italic;
+    font-family:'Iowan Old Style', Georgia, serif; font-style:italic;
     color:var(--ink-soft); font-size:14px;
   }
 

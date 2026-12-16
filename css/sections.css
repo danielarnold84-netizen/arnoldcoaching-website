@@ -99,6 +99,9 @@
 
 /* Hamburger */
 .nav__hamburger {
+  /* liegt über dem geöffneten Menü, sonst lässt es sich nicht per Knopf schließen */
+  position: relative;
+  z-index: calc(var(--z-overlay) + 1);
   display: flex;
   flex-direction: column;
   justify-content: center;
